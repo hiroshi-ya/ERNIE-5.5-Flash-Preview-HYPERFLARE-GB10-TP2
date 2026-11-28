@@ -116,7 +116,7 @@ The `gb10-preview` branch (in the huggingface repository) contains the Hyperflar
 ```console
 $ ignition export baidu/ERNIE-5.5-Flash-Preview \
     --ranks        2 \
-    --rendezvous   $SERVER_IP:$SERVER_PORT \
+    --rendezvous   $HEAD_IP:$HEAD_PORT \
     --gpus         0 \
     --max-concurrency 8 \
     --mtp-draft-tokens 7 \
