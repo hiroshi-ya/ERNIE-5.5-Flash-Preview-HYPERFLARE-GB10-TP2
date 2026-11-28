@@ -18,7 +18,7 @@ base_model:
 A prepared [Hyperflare](https://github.com/NVIDIA/hyperflare-inference) (at [`PR#500`](https://github.com/NVIDIA/hyperflare-inference/pull/500)) runtime
 package for **ERNIE-5.5-Flash-Preview** running across two **DGX Sparks** (GB10 / SM121). The base checkpoint for the model is
 [`baidu/ERNIE-5.5-Flash-Preview`](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview)
-at `ace1100`. This package can be served with vision support, a full **1,048,576-token** context, and around **3.9 million KV tokens**.
+at `ace1100`. This package can be served with a full **1,048,576-token** context and around **3.9 million KV tokens**.
 
 [![Static Badge](https://img.shields.io/badge/github-repo-black?style=for-the-badge&logo=github)](https://github.com/hiroshi-ya/ERNIE-5.5-Flash-Preview-HYPERFLARE-GB10-TP2) &nbsp; [![Static Badge](https://img.shields.io/badge/hugging%20face-model%20card-%23FFD21E?style=for-the-badge&logo=huggingface)](https://huggingface.co/hiroshiya/ERNIE-5.5-Flash-Preview-HYPERFLARE-GB10-TP2)
 
